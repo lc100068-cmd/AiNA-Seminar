@@ -1,0 +1,32 @@
+'use strict';
+(() => {
+  // All price boundaries are explicitly defined in Japan Standard Time.
+  const phases = [
+    {id:'first', end:Date.parse('2027-01-01T00:00:00+09:00'), offer:'12/31まで 超早割1,500円'},
+    {id:'second', end:Date.parse('2027-01-12T00:00:00+09:00'), offer:'1/11まで 早割2,000円'},
+    {id:'regular', end:Date.parse('2027-01-18T21:00:00+09:00'), offer:'通常価格2,500円｜1/18 21:00まで'}
+  ];
+  const futureLabels = ['受付前','1/1から','1/12から'];
+  function phaseIndex(now) { const i=phases.findIndex(p=>now<p.end); return i<0 ? phases.length : i; }
+  function render() {
+    const active=phaseIndex(Date.now());
+    document.querySelectorAll('[data-current-offer]').forEach(el=>{ el.textContent=active<phases.length?phases[active].offer:'本講座の受付は終了しました'; });
+    document.querySelectorAll('[data-stage]').forEach((el,i)=>{
+      el.classList.toggle('is-current',i===active);
+      el.classList.toggle('is-past',i<active);
+      const badge=el.querySelector('[data-stage-badge]');
+      if(badge)badge.textContent=i<active?'受付終了':i===active?'受付中':futureLabels[i];
+    });
+    document.querySelectorAll('[data-application]').forEach(el=>{
+      if(active===phases.length){
+        el.removeAttribute('href');el.setAttribute('aria-disabled','true');el.setAttribute('tabindex','-1');el.textContent='受付は終了しました';
+      }
+    });
+    if(active===phases.length){
+      const note=document.getElementById('registration');
+      if(note)note.textContent='本講座の参加受付は終了しました。';
+    }
+  }
+  render();
+  setInterval(render,30000);
+})();
