@@ -98,7 +98,7 @@ body{background:#fdfbf7}
 .hero h1{font-size:34px;letter-spacing:0}
 }
 /* One participation fee for all attendees. */
-.tickets .ticket-grid{grid-template-columns:minmax(0,1fr);max-width:560px;margin-inline:auto}
+.tickets .ticket-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:960px;margin-inline:auto}@media(max-width:760px){.tickets .ticket-grid{grid-template-columns:minmax(0,1fr)}}
 .ticket-uniform{display:block;text-align:center;padding:28px 24px;border:1px solid #bddcc7;background:#fffdf9}
 .ticket-uniform .ticket-label{justify-content:center;font-size:15px}
 .ticket-uniform .ticket-price{text-align:center;font-size:56px;margin-top:8px}
@@ -108,3 +108,5 @@ body{background:#fdfbf7}
 
 /* Soft green theme */
 :root{--blue:#4f7d5e;--blue-dark:#3e664b}
+
+.ticket{text-align:center}.ticket-label{justify-content:center}.ticket-price{text-align:center!important;font-size:48px!important;grid-column:auto!important;grid-row:auto!important;margin-top:8px!important}.ticket-early{background:#f3faf4}@media(max-width:760px){.ticket{display:block!important}.ticket-price{font-size:44px!important}}
