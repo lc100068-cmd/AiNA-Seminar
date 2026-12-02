@@ -2,9 +2,9 @@
 (() => {
   // All price boundaries are explicitly defined in Japan Standard Time.
   const phases = [
-    {id:'first', end:Date.parse('2026-12-07T00:00:00+09:00'), offer:'12/6まで 超早割1,500円'},
-    {id:'second', end:Date.parse('2026-12-18T00:00:00+09:00'), offer:'12/17まで 早割2,000円'},
-    {id:'regular', end:Date.parse('2026-12-18T21:00:00+09:00'), offer:'当日価格2,500円｜12/18 21:00まで'}
+    {id:'first', end:Date.parse('2026-12-07T00:00:00+09:00'), offer:'12/6まで 超早割2,000円'},
+    {id:'second', end:Date.parse('2026-12-18T00:00:00+09:00'), offer:'12/17まで 早割3,500円'},
+    {id:'regular', end:Date.parse('2026-12-18T21:00:00+09:00'), offer:'当日価格5,000円｜12/18 21:00まで'}
   ];
   const futureLabels = ['受付前','12/7から','12/18当日'];
   function phaseIndex(now) { const i=phases.findIndex(p=>now<p.end); return i<0 ? phases.length : i; }
