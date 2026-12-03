@@ -2,7 +2,7 @@
 (() => {
   // All price boundaries are explicitly defined in Japan Standard Time.
   const phases = [
-    {id:'first', end:Date.parse('2026-12-07T00:00:00+09:00'), offer:'12/6まで 超早割2,000円'},
+    {id:'first', end:Date.parse('2026-12-07T00:00:00+09:00'), offer:'12/6まで 超早割3,000円'},
     {id:'second', end:Date.parse('2026-12-18T00:00:00+09:00'), offer:'12/17まで 早割3,500円'},
     {id:'regular', end:Date.parse('2026-12-18T21:00:00+09:00'), offer:'当日価格5,000円｜12/18 21:00まで'}
   ];
