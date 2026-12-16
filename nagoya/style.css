@@ -142,3 +142,8 @@ h1,h2,h3{font-family:var(--sans);font-weight:600}
  .meetup-scene{margin:22px 0}
  #meetup .feature h3{margin-top:0}
 }
+
+/* Matching hand-painted watercolor artwork for both event dates. */
+.meetup-scene{background:#fbf8f3}
+.meetup-scene img{aspect-ratio:1/1;object-fit:contain}
+.lesson-art{background-image:url('assets/learning-blue-watercolor.webp');background-color:#fbfcfc}
