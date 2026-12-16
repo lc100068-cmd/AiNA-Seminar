@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none"><rect width="360" height="280" rx="18" fill="#f3f8fa"/>
+<path d="M37 237h286" stroke="#ccdee6" stroke-width="3" stroke-linecap="round"/>
+<rect x="128" y="31" width="105" height="52" rx="12" fill="#fff" stroke="#2c6582" stroke-width="3"/>
+<path d="m157 83 12 12V83" fill="#fff" stroke="#2c6582" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="154" cy="57" r="4" fill="#7da7bb"/><circle cx="181" cy="57" r="4" fill="#7da7bb"/><circle cx="208" cy="57" r="4" fill="#7da7bb"/>
+<circle cx="83" cy="121" r="25" fill="#f4d8c3" stroke="#2c6582" stroke-width="3"/>
+<path d="M59 119c-6-23 6-35 24-35s27 13 24 34l-8-18c-12 7-24 8-37 8Z" fill="#294f62"/>
+<path d="M48 196v-17c0-23 15-35 35-35s35 12 35 35v17" fill="#9dbfcd" stroke="#2c6582" stroke-width="3"/>
+<circle cx="273" cy="120" r="25" fill="#f4d8c3" stroke="#2c6582" stroke-width="3"/>
+<path d="M246 124c-6-28 8-43 28-40 21 3 29 17 26 43l-13-27c-7 10-22 15-37 13Z" fill="#5b6d69"/>
+<path d="M239 196v-18c0-23 14-35 34-35s35 12 35 35v18" fill="#b8cfc4" stroke="#2c6582" stroke-width="3"/>
+<circle cx="180" cy="126" r="25" fill="#f4d8c3" stroke="#2c6582" stroke-width="3"/>
+<path d="M156 124c-2-26 9-35 26-34 15 1 27 14 23 33l-12-19c-10 8-20 8-34 9Z" fill="#294f62"/>
+<path d="M145 190v-17c0-15 15-26 35-26s35 11 35 26v17" fill="#e1c4a6" stroke="#2c6582" stroke-width="3"/>
+<ellipse cx="180" cy="209" rx="133" ry="30" fill="#e1ebef" stroke="#2c6582" stroke-width="3"/>
+<path d="M78 228v22M282 228v22" stroke="#2c6582" stroke-width="4" stroke-linecap="round"/>
+<rect x="149" y="182" width="53" height="31" rx="4" fill="#fff" stroke="#7da7bb" stroke-width="2" transform="rotate(-7 149 182)"/>
+<path d="m161 193 24-3m-23 11 16-2" stroke="#a8c4d1" stroke-width="3" stroke-linecap="round"/>
+<path d="M103 192h16v13q-8 8-16 0v-13Zm16 3h5q7 7-5 10" fill="#fff" stroke="#7da7bb" stroke-width="2"/>
+<rect x="237" y="192" width="15" height="27" rx="3" fill="#fff" stroke="#7da7bb" stroke-width="2" transform="rotate(12 237 192)"/>
+</svg>

@@ -125,3 +125,20 @@ h1,h2,h3{font-family:var(--sans);font-weight:600}
 @media(max-width:1100px){.hero h1{font-size:37px}}
 @media(max-width:760px){.hero h1{font-size:clamp(27px,7.8vw,37px);line-height:1.6}.hero-lead{font-size:15px}}
 @media(max-width:359px){.hero h1{font-size:27px}}
+
+/* Square, readable artwork across both event panels. */
+.hero-art.meetup-art{width:100%;max-width:480px;aspect-ratio:1/1;justify-self:center}
+.hero-art.meetup-art img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;object-position:right center}
+.lesson-art{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1/1;flex:none;opacity:1;border-radius:12px;background-color:#faf7f1;background-size:300% 100%;margin:24px 0}
+.lesson-sns{background-position:0 center}
+.lesson-tools{background-position:50% center}
+.lesson-apps{background-position:100% center}
+.meetup-scene{display:block;width:100%;margin:24px 0;border-radius:12px;background:#f3f8fa;overflow:hidden}
+.meetup-scene img{display:block;width:100%;height:auto;aspect-ratio:360/280;object-fit:contain}
+#meetup .feature h3{margin-top:0}
+@media(max-width:760px){
+ .hero-art.meetup-art{max-width:350px;align-self:center}
+ .lesson-art{height:auto;max-height:none;aspect-ratio:1/1;margin:22px 0}
+ .meetup-scene{margin:22px 0}
+ #meetup .feature h3{margin-top:0}
+}
